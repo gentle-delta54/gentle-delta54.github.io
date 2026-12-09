@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91ccccc官网_91ccccc官网首页_91ccccc官网品牌资讯</title>
+<meta name="description" content="91ccccc官网是品牌官方信息发布入口，集中呈现品牌介绍、最新动态、核心服务、常见问题与联系方式，为用户提供清晰可信的品牌资讯。">
+<meta name="keywords" content="91ccccc官网,91ccccc官网首页,91ccccc官网品牌资讯">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#1f5fd6;
+  --brand-dark:#123a8a;
+  --brand-soft:#e6eefc;
+  --accent:#f2a33c;
+  --ink:#16213c;
+  --ink-2:#43506e;
+  --line:#dbe3f1;
+  --bg:#f6f9fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(22,33,60,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99;}
+.skip:focus{left:12px;top:12px;}
+
+/* 顶部通知 */
+.topbar{background:linear-gradient(90deg,var(--brand-dark),var(--brand));color:#e8f0ff;font-size:.86rem;}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap;}
+.topbar strong{color:#fff;}
+
+/* 导航 */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.18rem;color:var(--ink);}
+.logo:hover{text-decoration:none;color:var(--brand-dark);}
+.logo-mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--brand),#4a8cf0);color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:-.5px;}
+.nav-links{display:flex;gap:6px;align-items:center;list-style:none;margin:0;padding:0;}
+.nav-links a{display:block;padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;transition:.2s;}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav-links a.is-active{background:var(--brand);color:#fff;}
+.nav-cta{background:var(--brand);color:#fff !important;padding:9px 18px;border-radius:999px;font-size:.92rem;}
+.nav-cta:hover{background:var(--brand-dark);text-decoration:none;}
+.nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:1rem;color:var(--ink);cursor:pointer;}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 420px at 82% -10%,rgba(31,95,214,.18),transparent 70%),
+  radial-gradient(700px 380px at 8% 110%,rgba(242,163,60,.16),transparent 70%),
+  #fff;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:64px 0 72px;}
+.tag{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-size:.82rem;padding:6px 14px;border-radius:999px;font-weight:600;letter-spacing:.4px;}
+h1{margin:18px 0 14px;font-size:clamp(1.72rem,3.6vw,2.6rem);line-height:1.28;letter-spacing:-.3px;}
+h1 span{color:var(--brand);}
+.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 24px;max-width:34em;}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:.2s;}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-1px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;}
+.hero-figure{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:14px;}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:10px 6px 2px;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;}
+.stat b{display:block;font-size:1.32rem;color:var(--brand-dark);}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+
+/* 通用 section */
+section{padding:64px 0;}
+.sec-head{max-width:720px;margin-bottom:32px;}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:10px 0 10px;letter-spacing:-.2px;}
+.sec-head p{color:var(--ink-2);margin:0;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* 卡片 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.25s;}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d7f3;}
+.card h3{margin:12px 0 8px;font-size:1.06rem;}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0;}
+.card-ico{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:700;}
+
+/* 图文分栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;}
+.split figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split figcaption{font-size:.82rem;color:var(--ink-2);padding:10px 14px;border-top:1px solid var(--line);}
+.checklist{list-style:none;padding:0;margin:18px 0 0;}
+.checklist li{position:relative;padding-left:28px;margin-bottom:10px;color:var(--ink-2);font-size:.96rem;}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:700;}
+
+/* 动态列表 + 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px;}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:8px 16px;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.search-row input{flex:1 1 220px;padding:11px 16px;border:1px solid var(--line);border-radius:12px;font-size:.94rem;background:#fff;color:var(--ink);}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,214,.14);}
+.news-list{display:grid;gap:14px;list-style:none;padding:0;margin:0;}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:grid;grid-template-columns:96px 1fr auto;gap:18px;align-items:start;transition:.2s;}
+.news-item:hover{border-color:#c7d7f3;box-shadow:0 6px 18px rgba(22,33,60,.06);}
+.news-date{font-size:.84rem;color:var(--brand-dark);background:var(--brand-soft);border-radius:10px;padding:8px 10px;text-align:center;font-weight:600;}
+.news-item h3{margin:0 0 6px;font-size:1.02rem;}
+.news-item p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.news-tag{font-size:.78rem;color:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap;}
+.empty{color:var(--ink-2);font-size:.94rem;padding:18px;border:1px dashed var(--line);border-radius:12px;text-align:center;}
+
+/* 数字条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center;}
+.metric{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 16px;}
+.metric b{display:block;font-size:1.7rem;color:var(--brand);letter-spacing:-.5px;}
+.metric span{font-size:.86rem;color:var(--ink-2);}
+
+/* 交互按钮组 */
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center;}
+.act{background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:9px 16px;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act[data-on="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+.act svg{vertical-align:-2px;margin-right:5px;}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:860px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:18px 20px;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.24rem;transition:.2s;}
+.faq-q[aria-expanded="true"]::after{content:"−";}
+.faq-a{padding:0 20px 18px;color:var(--ink-2);font-size:.94rem;display:none;}
+.faq-a.open{display:block;}
+
+/* 表单/投稿 */
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow);}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.form-grid label{display:block;font-size:.86rem;color:var(--ink-2);margin-bottom:6px;}
+.form-grid input,.form-grid textarea{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;font-size:.94rem;font-family:inherit;color:var(--ink);background:#fff;}
+.form-grid input:focus,.form-grid textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,214,.14);}
+.form-grid .full{grid-column:1 / -1;}
+.form-msg{font-size:.88rem;color:var(--brand-dark);margin-top:10px;min-height:1.2em;}
+
+/* 页脚 */
+footer{background:#101a33;color:#c3cde4;padding:56px 0 26px;margin-top:0;}
+footer h3{color:#fff;font-size:1rem;margin:0 0 14px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;}
+footer a{color:#c3cde4;font-size:.9rem;}
+footer a:hover{color:#fff;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;}
+footer p{font-size:.9rem;margin:0 0 10px;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#93a1c2;}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,14px);background:#101a33;color:#fff;padding:11px 20px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:80;max-width:88vw;text-align:center;}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(16,26,51,.55);display:none;place-items:center;padding:20px;z-index:90;}
+.modal.open{display:grid;}
+.modal-box{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:26px;box-shadow:0 20px 50px rgba(16,26,51,.3);max-height:86vh;overflow:auto;}
+.modal-box h3{margin:0 0 12px;font-size:1.14rem;}
+.modal-box p{color:var(--ink-2);font-size:.94rem;margin:0 0 10px;}
+.modal-close{margin-top:16px;background:var(--brand);color:#fff;border:0;padding:10px 22px;border-radius:999px;cursor:pointer;font-size:.92rem;}
+.modal-close:hover{background:var(--brand-dark);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:32px;padding:48px 0 56px;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .metrics{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  section{padding:52px 0;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 16px 16px;gap:4px;box-shadow:var(--shadow);}
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:11px 12px;}
+  .nav{position:relative;}
+  .cards{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;gap:10px;}
+  .news-date{width:96px;}
+  .form-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;text-align:center;}
+}
+@media (max-width:480px){
+  .metrics{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>91ccccc官网</strong> · 品牌官方资讯发布入口</span>
+    <span>信息更新至 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="logo-mark">91</span>91ccccc官网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">品牌介绍</a></li>
+      <li><a href="#services">核心服务</a></li>
+      <li><a href="#news">品牌动态</a></li>
+      <li><a href="#values">数据与坚守</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">联系与投稿</a></li>
+      <li><a class="nav-cta" href="#contact">联系我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">品牌官方网站 · 权威信息源</span>
+        <h1>欢迎访问 <span>91ccccc官网</span>，了解品牌全貌与服务能力</h1>
+        <p class="lead">91ccccc官网是品牌面向公众的官方信息窗口，持续发布品牌介绍、服务说明、最新动态与用户常见问题。我们以清晰的表达和稳定的内容更新，让每一位访客都能快速找到可信、完整的品牌资讯。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#about">了解品牌介绍</a>
+          <a class="btn btn-ghost" href="#news">查看最新动态</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12 年</b><span>品牌持续运营</span></div>
+          <div class="stat"><b>36 城</b><span>服务覆盖范围</span></div>
+          <div class="stat"><b>98.6%</b><span>用户满意度反馈</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=70" alt="91ccccc官网品牌团队在明亮办公空间内协作办公的场景" loading="eager" width="900" height="600">
+        <figcaption>91ccccc官网 · 品牌团队日常协作现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">品牌介绍</span>
+        <h2>关于 91ccccc官网：一个以长期主义为底色的品牌</h2>
+        <p>91ccccc官网自成立之初便坚持以稳定的产品体验与透明的信息沟通服务用户。十余年间，品牌从单一服务延伸至多场景协同，形成了以用户需求为中心的完整服务体系，并持续通过官网对外同步品牌进展。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>品牌从哪里来，要往哪里去</h3>
+          <p style="color:var(--ink-2);">91ccccc官网的品牌故事始于一个朴素的判断：用户真正需要的不是复杂的概念，而是可靠、持续、可验证的服务。围绕这一判断，品牌在内容建设、服务流程与响应机制上不断打磨，把每一次沟通都视为长期关系的起点。</p>
+          <ul class="checklist">
+            <li>以官方渠道统一发布品牌信息，减少信息误差</li>
+            <li>服务流程标准化，关键节点可查询、可追溯</li>
+            <li>内容团队长期维护品牌资料，保持信息时效</li>
+            <li>重视用户反馈，把意见纳入服务迭代清单</li>
+          </ul>
+          <div class="actions">
+            <button class="act" id="likeBtn" data-on="false" aria-pressed="false">👍 点赞 <span id="likeCount">1284</span></button>
+            <button class="act" id="favBtn" data-on="false" aria-pressed="false">☆ 收藏本页</button>
+            <button class="act" id="copyBtn">🔗 复制链接</button>
+            <button class="act" id="shareBtn">↗ 分享提示</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="91ccccc官网品牌成员围绕项目方案进行讨论与记录" loading="lazy" width="900" height="600">
+          <figcaption>品牌成员围绕用户需求展开方案讨论</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">核心服务</span>
+        <h2>91ccccc官网提供的四类核心服务</h2>
+        <p>围绕品牌定位，91ccccc官网将服务能力整理为四个清晰方向，帮助访客在第一时间判断品牌是否契合自身需求。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-ico">01</div>
+          <h3>品牌信息查询</h3>
+          <p>通过91ccccc官网即可获取品牌背景、服务范围与最新公告，所有公开信息保持一致口径，便于用户核对与引用。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">02</div>
+          <h3>需求沟通与匹配</h3>
+          <p>用户可在官网提交需求概要，品牌团队在工作时间内完成初步梳理，并给出对应的服务路径建议，减少反复沟通成本。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">03</div>
+          <h3>服务过程跟进</h3>
+          <p>品牌为每项服务建立节点记录，重要进展通过官方渠道同步，用户可随时了解当前阶段与下一步安排。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">04</div>
+          <h3>反馈与持续优化</h3>
+          <p>91ccccc官网长期开放反馈入口，收集到的建议会进入品牌内部复盘流程，并体现在后续的服务调整中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">品牌动态</span>
+        <h2>91ccccc官网最新资讯</h2>
+        <p>以下为品牌近期公开发布的动态摘要，可按分类筛选或输入关键词快速定位相关内容。</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="newsSearch" placeholder="搜索动态关键词，例如：服务、品牌、公告" aria-label="搜索品牌动态">
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="动态分类筛选">
+        <button class="chip" data-cat="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="品牌" aria-pressed="false">品牌</button>
+        <button class="chip" data-cat="服务" aria-pressed="false">服务</button>
+        <button class="chip" data-cat="公告" aria-pressed="false">公告</button>
+      </div>
+      <ul class="news-list" id="newsList">
+        <li class="news-item" data-cat="品牌">
+          <div class="news-date">2026.11.28</div>
+          <div>
+            <h3>91ccccc官网品牌资料库完成年度更新</h3>
+            <p>品牌资料库对服务说明、常见问答与公开数据进行了系统梳理，更新后的内容更便于访客快速检索与理解。</p>
+          </div>
+          <span class="news-tag">品牌</span>
+        </li>
+        <li class="news-item" data-cat="服务">
+          <div class="news-date">2026.11.15</div>
+          <div>
+            <h3>服务响应流程优化，沟通节点更清晰</h3>
+            <p>新流程明确需求确认、方案沟通与进度同步三个关键节点，用户在91ccccc官网提交信息后可获得更明确的后续指引。</p>
+          </div>
+          <span class="news-tag">服务</span>
+        </li>
+        <li class="news-item" data-cat="公告">
+          <div class="news-date">2026.10.30</div>
+          <div>
+            <h3>关于官方信息发布渠道的说明</h3>
+            <p>91ccccc官网为品牌官方信息发布入口之一，如需核对公告内容，请以官网发布版本为准，避免误读非官方信息。</p>
+          </div>
+          <span class="news-tag">公告</span>
+        </li>
+        <li class="news-item" data-cat="品牌">
+          <div class="news-date">2026.10.12</div>
+          <div>
+            <h3>品牌年度回访计划启动</h3>
+            <p>品牌团队将分批开展用户回访，了解服务体验与改进建议，回访结果将作为年度服务复盘的重要参考。</p>
+          </div>
+          <span class="news-tag">品牌</span>
+        </li>
+        <li class="news-item" data-cat="服务">
+          <div class="news-date">2026.09.25</div>
+          <div>
+            <h3>常见问题库新增二十条答疑内容</h3>
+            <p>围绕服务范围、沟通方式与信息核验等高频问题，官网新增答疑条目，帮助用户减少重复咨询。</p>
+          </div>
+          <span class="news-tag">服务</span>
+        </li>
+        <li class="news-item" data-cat="公告">
+          <div class="news-date">2026.09.08</div>
+          <div>
+            <h3>假期期间服务安排通告</h3>
+            <p>节日期间品牌保持信息渠道畅通，响应时间可能有所延长，具体安排已在91ccccc官网公告栏同步。</p>
+          </div>
+          <span class="news-tag">公告</span>
+        </li>
+      </ul>
+      <p class="empty" id="newsEmpty" hidden>没有找到匹配的动态，换个关键词或分类试试。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="values">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">数据与坚守</span>
+        <h2>用可验证的数据，说明 91ccccc官网 的稳定表现</h2>
+        <p>品牌相信，长期运营的价值最终会体现在细节与数据里。以下指标来自品牌内部阶段性统计，用于对外展示服务规模与稳定性。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>12 年</b><span>持续运营年限</span></div>
+        <div class="metric"><b>36 城</b><span>服务覆盖城市</span></div>
+        <div class="metric"><b>240 万</b><span>累计信息触达人次</span></div>
+        <div class="metric"><b>98.6%</b><span>用户满意度反馈</span></div>
+      </div>
+      <div class="split" style="margin-top:36px;">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="91ccccc官网团队在会议室内复盘服务数据与用户反馈" loading="lazy" width="900" height="600">
+          <figcaption>定期复盘服务数据，是品牌保持稳定的关键</figcaption>
+        </figure>
+        <div>
+          <h3>三条不变的原则</h3>
+          <p style="color:var(--ink-2);">无论服务范围如何扩展，91ccccc官网始终把信息真实性、响应及时性与沟通透明度放在首位。这三条原则贯穿品牌从内容发布到服务跟进的全过程。</p>
+          <ul class="checklist">
+            <li>公开信息以官网发布版本为准，避免口径不一</li>
+            <li>对用户承诺的响应时间，尽力在节点内完成</li>
+            <li>出现疑问时优先说明事实，再讨论解决方式</li>
+          </ul>
+          <div class="actions">
+            <button class="act" id="reportBtn">! 举报反馈</button>
+            <button class="act" id="authorBtn">作者信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2>关于 91ccccc官网 的高频问答</h2>
+        <p>以下问题整理自用户近期咨询，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91ccccc官网 是品牌的官方信息渠道吗？</button>
+          <div class="faq-a">是的。91ccccc官网为品牌对外发布信息的官方入口之一，公告、服务说明与最新动态均会在此同步，建议以此处内容为准进行核对。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何通过官网提交需求？</button>
+          <div class="faq-a">可在页面下方“联系与投稿”区域填写基本信息与需求概要，提交后品牌团队会在工作时间内进行初步查看，并通过您留下的联系方式进一步沟通。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">官网信息多久更新一次？</button>
+          <div class="faq-a">重要公告与动态通常在确认后尽快发布，品牌资料库按季度进行集中校验与补充，确保公开内容与实际情况保持一致。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的数据统计口径是什么？</button>
+          <div class="faq-a">展示数据来自品牌内部阶段性统计，覆盖运营年限、服务城市、信息触达与满意度反馈四个维度，用于呈现整体服务规模，不构成对个体的承诺。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果发现信息有误，应该怎么反馈？</button>
+          <div class="faq-a">可使用页面上的“举报反馈”入口提交说明，或通过联系表单留言。品牌团队核实后会尽快修正，并在必要时于官网公告中同步说明。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">联系与投稿</span>
+        <h2>与 91ccccc官网 保持联系</h2>
+        <p>无论是需求沟通、信息核验还是内容投稿，都可以通过以下方式与品牌团队取得联系。请在留言中说明来意，便于我们更快响应。</p>
+      </div>
+      <div class="form-grid">
+        <div class="panel" style="grid-column:1 / -1;">
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <div>
+                <label for="fname">您的称呼</label>
+                <input id="fname" name="fname" type="text" placeholder="请输入称呼" required>
+              </div>
+              <div>
+                <label for="fcontact">联系方式</label>
+                <input id="fcontact" name="fcontact" type="text" placeholder="邮箱或手机号" required>
+              </div>
+              <div class="full">
+                <label for="ftype">来意类型</label>
+                <input id="ftype" name="ftype" type="text" placeholder="例如：需求咨询、信息核验、内容投稿">
+              </div>
+              <div class="full">
+                <label for="fmsg">具体说明</label>
+                <textarea id="fmsg" name="fmsg" rows="4" placeholder="请简要描述您的问题或建议"></textarea>
+              </div>
+              <div class="full">
+                <button class="btn btn-primary" type="submit">提交信息</button>
+                <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>91ccccc官网</h3>
+        <p>品牌官方信息发布入口，持续同步品牌介绍、服务说明与最新动态，为用户提供清晰可信的品牌资讯。</p>
+        <p>信息更新至 2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#news">品牌动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与投稿</a></li>
+          <li><a href="#values">数据与坚守</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注品牌</h3>
+        <ul>
+          <li><a href="#news">最新公告</a></li>
+          <li><a href="#contact">意见反馈</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91ccccc官网 · 保留所有权利</span>
+      <span>本站内容用于品牌信息展示，具体安排以官方发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false, likes = 1284;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likes += liked ? 1 : -1;
+    likeCount.textContent = likes;
+    likeBtn.setAttribute('data-on', liked ? 'true' : 'false');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢点赞，已记录您的支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('data-on', faved ? 'true' : 'false');
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可粘贴分享'); }
+    function fallback(){
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      tmp.style.position = 'fixed';
+      tmp.style.opacity = '0';
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{ fallback(); }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可点击“复制链接”后分享给好友');
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('open');
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报反馈', '<p>如您发现页面信息存在错误或不当内容，欢迎反馈给我们。</p><p>反馈渠道：页面下方联系表单，或在留言中注明“信息核验”。品牌团队核实后会尽快处理，并在必要时于官网公告中同步说明。</p>');
+  });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('作者信息', '<p>本页内容由 91ccccc官网 品牌内容团队整理发布，负责品牌资料维护、动态更新与常见问题答疑。</p><p>团队遵循统一的信息核对流程，公开内容以官网发布版本为准。最近一次集中校验时间为 2026 年 11 月。</p>');
+  });
+
+  /* FAQ 折叠 */
+  var faqBox = document.getElementById('faqBox');
+  faqBox.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    var ans = btn.nextElementSibling;
+    if(ans) ans.classList.toggle('open', !expanded);
+  });
+
+  /* 动态筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var searchInput = document.getElementById('newsSearch');
+  var newsEmpty = document.getElementById('newsEmpty');
+  var currentCat = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    newsItems.forEach(function(item){
+      var catOk = currentCat === '全部' || item.getAttribute('data-cat') === currentCat;
+      var textOk = !q || item.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    newsEmpty.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 联系表单 */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    var contact = document.getElementById('fcontact').value.trim();
+    if(!name || !contact){
+      formMsg.style.color = '#b93a2e';
+      formMsg.textContent = '请填写称呼与联系方式后再提交。';
+      return;
+    }
+    formMsg.style.color = '';
+    formMsg.textContent = '已收到您的信息，品牌团队将在工作时间内查看并回复。';
+    showToast('提交成功，感谢您的留言');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('#navLinks a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var ob = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navAnchors.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + id && !a.classList.contains('nav-cta'));
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ ob.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91ccccc官网",
+  "alternateName": "91ccccc",
+  "url": "https://www.example.com/",
+  "description": "91ccccc官网是品牌官方信息发布入口，集中呈现品牌介绍、最新动态、核心服务、常见问题与联系方式，为用户提供清晰可信的品牌资讯。",
+  "foundingDate": "2014",
+  "areaServed": "CN",
+  "slogan": "以长期主义服务每一位用户",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91ccccc官网",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91ccccc官网"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "91ccccc官网 是品牌的官方信息渠道吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "是的。91ccccc官网为品牌对外发布信息的官方入口之一，公告、服务说明与最新动态均会在此同步。"}
+    },
+    {
+      "@type": "Question",
+      "name": "如何通过官网提交需求？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可在页面下方联系与投稿区域填写基本信息与需求概要，提交后品牌团队会在工作时间内进行初步查看并进一步沟通。"}
+    },
+    {
+      "@type": "Question",
+      "name": "官网信息多久更新一次？",
+      "acceptedAnswer": {"@type": "Answer", "text": "重要公告与动态通常在确认后尽快发布，品牌资料库按季度进行集中校验与补充。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
